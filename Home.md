@@ -23,13 +23,13 @@
 
 调用以上方法传入子视图，这个子视图的 frame 必须是视图完全展示时候的frame，不然显示不出来。
 
-<h5>2、需要传入动画模式直接展示</h5>
+<h3>2、需要传入动画模式直接展示</h3>
 
 + (instancetype)showToWindowWithSubView:(UIView *)subView popShowAnimation:(id<YJHPopupCoder>)animationCoder;
 
 调用以上方法传入遵守 YJHPopupCoder 协议的动画对象
 
-<h5>3、背景视图和子视图都是自己定义的</h5>
+<h3>3、背景视图和子视图都是自己定义的</h3>
 
 + (instancetype)showToView:(UIView *)view subView:(UIView *)subView;
 
@@ -37,7 +37,7 @@
 
 + (instancetype)showToView:(UIView *)view subView:(UIView *)subView popShowAnimation:(id<YJHPopupCoder>)animationCoder;
 
-<h5>4、自定义动画展示</h5>
+<h3>4、自定义动画展示</h3>
 
 如果 YJHPopupView 提供的两种动画不能满足需求，那么完全可以遵循 YJHPopupCoder 协议自己定义视图的展示动画
 
@@ -51,7 +51,7 @@ YJHCustomTransform类。
 
 
 
-<h4>二、视图隐藏</h4>
+<h2>二、视图隐藏</h2>
 
 1、对于展出的视图如果想隐藏，如果没有特殊需求直接点击背景即可隐藏视图。
 
@@ -59,7 +59,7 @@ YJHCustomTransform类。
 
 
 
-<h4>三、展示完成或者隐藏完成回调</h4>
+<h2>三、展示完成或者隐藏完成回调</h2>
 
 YJHPopupView 提供了视图展示完成或者隐藏完成的回调方法，均为 block 方式回调。
 
@@ -69,6 +69,6 @@ YJHPopupView 提供了视图展示完成或者隐藏完成的回调方法，均�
 
 
 
-<h4>四、视图交互</h4>
+<h2>四、视图交互</h2>
 
 默认这个视图的背景是可点击的（点击效果即隐藏视图），如果不想点击可以使用 isUseBackTapGesture 属性将其设置不可交互状态
