@@ -15,9 +15,9 @@
 
 <h1>使用</h1>
 
-<h4>一、视图展示 (视图默认提供了渐隐式动画)</h4>
+<h2>一、视图展示 (视图默认提供了渐隐式动画)</h2>
 
-<h5>1、不需要传入动画模式直接展示</h5>
+<h3>1、不需要传入动画模式直接展示</h3>
 
 + (instancetype)showToWindowWithSubView:(UIView *)subView;
 
