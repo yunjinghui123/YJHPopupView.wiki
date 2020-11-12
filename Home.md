@@ -2,7 +2,7 @@
 
 <h1>安装</h1>
 
-<h4>一、cocoapods集成</h4>
+<h2>一、cocoapods集成</h2>
 
 1、需安装cocoapods
 
@@ -10,7 +10,7 @@
 
 3、podfile文件夹所在目录执行 pod install
 
-<h4>二、将 YJHPopupView 文件夹拖入本地项目即可使用</h4>
+<h2>二、将 YJHPopupView 文件夹拖入本地项目即可使用</h2>
 
 
 <h1>使用</h1>
